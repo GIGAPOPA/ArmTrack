@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#120E0B" />
+    <meta name="description" content="Личный дневник тренировок по армрестлингу" />
+    <title>ArmTrack</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23221913%22%2F%3E%3Cg%20transform%3D%22rotate(-45%2032%2032)%22%20fill%3D%22%23F2C094%22%3E%3Crect%20x%3D%2210%22%20y%3D%2223%22%20width%3D%225%22%20height%3D%2218%22%20rx%3D%222.5%22%2F%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%227%22%20height%3D%2230%22%20rx%3D%223.5%22%2F%3E%3Crect%20x%3D%2226%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%2217%22%20width%3D%227%22%20height%3D%2230%22%20rx%3D%223.5%22%2F%3E%3Crect%20x%3D%2249%22%20y%3D%2223%22%20width%3D%225%22%20height%3D%2218%22%20rx%3D%222.5%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+    />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <clipPath id="flower" clipPathUnits="objectBoundingBox"><path id="petals" /></clipPath>
+      </defs>
+    </svg>
+    <header id="head"></header>
+    <main id="main"></main>
+    <footer>
+      <div id="mini"></div>
+      <nav id="nav" aria-label="Основная навигация"></nav>
+    </footer>
+    <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+    <div id="toast" role="status"></div>
+    <noscript>Для работы ArmTrack включите JavaScript.</noscript>
+    <template id="art">
+      <svg viewBox="0 0 440 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="sun" x2="0" y2="1">
+            <stop stop-color="#ffbf81" />
+            <stop offset="1" stop-color="#f16b38" />
+          </linearGradient>
+          <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r=".8" fill="#ffb476" />
+          </pattern>
+          <pattern
+            id="hatch"
+            width="4"
+            height="4"
+            patternTransform="rotate(32)"
+            patternUnits="userSpaceOnUse"
+          >
+            <path stroke="#48251c" stroke-width="1.5" d="M1 0v4" />
+          </pattern>
+        </defs>
+        <circle cx="250" cy="124" r="115" fill="url(#sun)" />
+        <circle
+          cx="250"
+          cy="124"
+          r="124"
+          stroke="#ffa25d"
+          opacity=".34"
+          stroke-dasharray="90 9 14 6 80 20"
+        />
+        <path d="M66 190V104L174 33 140 190M347 39l93 7v144h-78" fill="url(#dots)" opacity=".42" />
+        <path
+          fill="#fcb075"
+          d="m51 117 96-36-63 28 27-6zm51-50 47-11-34 12zm288 4 50-26-29 22 29-8-74 34zm-64-36 25-35-9 24 11-6-30 30 10-18zM191 39 156 5l19 11 1-7z"
+        />
+        <path fill="#351c16" d="M82 187 198 65l-16 30 33-27-33 86zm356-28L298 68l24 28-28-14 40 77z" />
+        <!-- Руки и захват -->
+        <g stroke="#281611" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+          <path
+            fill="#e88a59"
+            d="M32 200q27-29 66-43 21-27 56-39 35-13 59-44l13-21 25 25-24 44q-10 42-66 78"
+          />
+          <path
+            fill="#ffc48b"
+            stroke="none"
+            d="M70 181q24-18 51-22l-15-1q21-24 63-36l37-21-46 36 23-19-34 16-28 31z"
+          />
+          <path
+            fill="#783524"
+            stroke="none"
+            d="M84 197q53-24 59-39l-11 21q31-13 47-37l29-30-10 21 24-19-13 37-45 47z"
+          />
+          <path fill="url(#hatch)" stroke="none" d="m106 192 97-64-57 63zm-55 0 61-28-31 26z" />
+          <path d="M93 169q36-29 66-36m-21 25 33-19m-6 28q29-35 33-50" stroke-width="2.3" />
+          <path
+            fill="#b95939"
+            d="M447 201H330q-35-21-49-54l-14-35-24-24 32-27q5 24 38 44 31 12 51 35l12 13q37 1 71 23"
+          />
+          <path
+            fill="#ffb373"
+            stroke="none"
+            d="M304 104q44 17 70 55l-19-8 9 12-36-29 19 9-37-22 8 1zM382 156l50 18-34-6z"
+          />
+          <path fill="#57251c" stroke="none" d="M275 105q37 42 46 49l-9-23 42 55-4-15 52 23h-73l-40-35z" />
+          <path fill="url(#hatch)" stroke="none" d="m301 122 67 70h-58l-29-64zM370 165l62 19v10z" />
+          <path d="M330 134q24 12 46 35m-47 4-25-37m75 24 29 9" stroke-width="2.5" />
+          <path fill="#39201b" d="M183 102q19 1 46 31l14-31-36-23zM264 111q25-4 38-17l19 14q-7 19-43 33z" />
+          <path
+            d="M194 96q19 3 39 26m41-4q24-7 35-17m-31 29q26-9 37-23"
+            stroke="#eb8552"
+            stroke-width="3"
+          />
+          <path
+            fill="#f69b62"
+            d="m203 84 7-14-5-26q0-6 9-9l25-13q7-3 15 1l24 14q8 4 4 14l-2 19 15 22q-9 13-34 18l-15-14-13 14q-8-14-30-26Z"
+          />
+          <path
+            fill="#a5482d"
+            stroke="none"
+            d="m215 84 2-23 21-12 42-4-4 30 12 16-15 8-17-20-10 9-14 15z"
+          />
+          <path
+            fill="#ffd094"
+            d="m209 71-4-23q-1-8 5-11l26-13q6-2 10 3t-3 10l-18 10 20-10q6-3 10 3t-4 11l-20 9 20-8q10-2 10 6t-23 16l17-5q10-2 9 8-2 8-23 12l-12 11"
+          />
+          <path
+            fill="#faab6e"
+            d="M292 89q-15-13-14-27 0-19-9-23l-18-8q-8-3-15 5l-13 13q-4 5 1 10 6 6 17-2l8-6 10 8q-7 12 0 24"
+          />
+          <path
+            d="m226 50 6-5 5 5-5 5zm20 46 10-12m-39-29 6-5m0 18 9-5m-4 14 10-4m-2 12 7-2m24-33-8 9m15 19-7-10"
+            stroke-width="2.2"
+          />
+          <path d="m260 90 14 9-9 4zM218 80l11 8-6 5z" fill="#ffdb9d" stroke="none" />
+        </g>
+      </svg>
+    </template>
+  </body>
+</html>
